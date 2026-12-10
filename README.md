@@ -7,17 +7,17 @@
 
 This template has a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game scene.  
 
-For *Godot 4.7* (4.4+ compatible)
+For *Godot 4.8* (4.4+ compatible)
 
 [Example on itch.io](https://maaack.itch.io/godot-game-template)  
+
+This template was originally made for Godot Wild Jam. To avoid ethical concerns and to be compatible with that jam, this repo has a no AI/LLM-generated output policy. Please open an [issue](https://github.com/Maaack/Godot-Game-Template/issues) if there is a violation.  
 
 ## Objective
 
 Setup menus and accessibility features in about 15 minutes.
 
 The template can be the start of a new project, or plug into an existing one. It is game agnostic (2D or 3D) and can work with multiple target resolutions, up to 4k and down to 640x360. It's meant to cover the needs for a typical game jam, while remaining scalable and extensible enough to support commercial games.
-
-This template was originally made for Godot Wild Jam, and shares a no AI/LLM-gen policy. Please open an [issue](https://github.com/Maaack/Godot-Game-Template/issues) if there is a violation.  
 
 ## Choosing A Template
 

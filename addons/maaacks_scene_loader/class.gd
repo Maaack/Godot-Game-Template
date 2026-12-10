@@ -18,7 +18,7 @@ static func get_settings_path() -> String:
 	return PROJECT_SETTINGS_PATH
 
 static func get_loading_scene_path(override_path : String = "") -> String:
-	if (not override_path.is_empty()) and FileAccess.file_exists(override_path):
+	if (not override_path.is_empty()) and ResourceLoader.exists(override_path):
 		return override_path
 	return ProjectSettings.get_setting(PROJECT_SETTINGS_PATH + LOADING_SCENE_PATH_KEY, override_path)
 
