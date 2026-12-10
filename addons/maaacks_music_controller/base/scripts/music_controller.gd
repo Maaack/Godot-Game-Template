@@ -3,7 +3,9 @@ extends Node
 ##
 ## This node persistently checks for [AudioStreamPlayer] added to the scene tree.
 ## It detects stream players that match the [member audio_bus] and have autoplay on.
-## It then reparents the stream players to itself, and handles blending.
+## It then clones the stream players as a child of itself, with the same stream and audio bus.
+## When the original stream player exits the tree, the cloned stream player starts where the
+## original stream player left off, matching its volume and pitch.
 ## The expected use-case is to attach this script to an autoloaded scene.
 
 ## The prefix given to busses that should be ignored by user-facing volume controls.
