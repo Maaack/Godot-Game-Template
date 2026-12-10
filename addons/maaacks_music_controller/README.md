@@ -7,15 +7,15 @@
 
 This music controller keeps music playing between scenes and blends tracks.
 
-For *Godot 4.7* (4.3+ compatible)
+For *Godot 4.8* (4.3+ compatible)
 
 [Example on itch.io](https://maaack.itch.io/godot-game-template) of *[Maaack's Game Template](https://github.com/Maaack/Godot-Game-Template)*, which includes additional features.
+
+This addon was originally made for Godot Wild Jam. To avoid ethical concerns and to be compatible with that jam, this repo has a no AI/LLM-generated output policy. Please open an [issue](https://github.com/Maaack/Godot-Music-Controller/issues) if there is a violation.  
 
 ## Objective
 
 Setup blending between audio stream players in your scenes within 5 minutes.
-
-This plugin was originally made for Godot Wild Jam, and shares a no AI/LLM-gen policy. Please open an [issue](https://github.com/Maaack/Godot-Music-Controller/issues) if there is a violation.  
 
 ### Extras or Components
 
